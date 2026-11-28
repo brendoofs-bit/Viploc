@@ -4,6 +4,7 @@ export const SITE_NAME = 'Viploc Locações';
 export const WHATSAPP_NUMBER = '5521991605699';
 export const PHONE_DISPLAY = '(21) 99160-5699';
 export const PHONE_E164 = '+55-21-99160-5699';
+export const CONTACT_EMAIL = 'fernanda@viploc.com.br';
 export const LOGO_URL = 'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1780350671/viploc_logo_vermelha_pzzth2.png';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.jpg`;
 

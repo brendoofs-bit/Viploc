@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { Instagram, Star } from 'lucide-react';
 import { categories } from '@/data/categories';
 import { locations } from '@/data/locations';
-import { GOOGLE_BUSINESS_URL, INSTAGRAM_URL } from '@/data/site';
+import { CONTACT_EMAIL, GOOGLE_BUSINESS_URL, INSTAGRAM_URL } from '@/data/site';
 
 export function Footer() {
   return (
@@ -45,8 +45,17 @@ export function Footer() {
             <h3 className="mb-4 text-sm font-semibold text-white uppercase tracking-wider">Contato</h3>
             <ul className="space-y-2 text-sm text-gray-400">
               <li>Nome: Viploc Locações</li>
-              <li>Atendimento Exclusivo via WhatsApp</li>
+              <li>Atendimento via WhatsApp e E-mail</li>
               <li>WhatsApp: (21) 99160-5699</li>
+              <li>
+                E-mail:{' '}
+                <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  className="hover:text-white transition-colors"
+                >
+                  {CONTACT_EMAIL}
+                </a>
+              </li>
               <li>Área de atuação: Rio de Janeiro - RJ</li>
             </ul>
             <div className="mt-6 flex flex-col gap-2 text-sm">
