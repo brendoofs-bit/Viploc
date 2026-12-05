@@ -170,6 +170,7 @@ export const products = [
     name: 'Freezer Midea 198L Inverter',
     categoryId: 'freezers',
     slug: 'freezer-horizontal-midea-198l-mdrc280sfz',
+    showCoverInGallery: true,
     image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796510498/freezer-horizontal-branco-midea-com-painel-de-controle.png',
     gallery: [
       'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796510498/freezer-horizontal-branco-midea-com-painel-de-controle.png',

@@ -22,7 +22,8 @@ export default function Product() {
   const product = products.find(p => p.slug === productSlug);
   
   let images = product?.gallery && product.gallery.length > 0 
-    ? product.gallery.filter(img => img !== product.image) 
+    // Por padrão a foto de capa fica só no card; showCoverInGallery a mantém também na galeria.
+    ? product.gallery.filter(img => img !== product.image || ('showCoverInGallery' in product && product.showCoverInGallery)) 
     : [];
 
   if (images.length === 0) {
