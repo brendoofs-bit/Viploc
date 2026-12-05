@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Seo } from '@/components/seo/Seo';
 import { Button } from '@/components/ui/Button';
 import { 
@@ -15,6 +15,8 @@ import {
   X,
   Check,
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
   Star,
   AlertTriangle,
   Zap,
@@ -84,6 +86,16 @@ const PRODUCTS = [
     description: "Visual bonito pra bar, buffet, exposição",
     waMessage: "Olá! Quero saber a disponibilidade do Freezer Metalfrio 292L Tampa de Vidro",
     image: "https://res.cloudinary.com/dt8fp7f6t/image/upload/v1780359664/seladora-a-vacuo-domestica-metrovac-branco-cinza-com-tampa-transparente_gjlksm.webp"
+  },
+  {
+    id: 5,
+    tag: "NOVIDADE",
+    tagColor: "bg-[#E10600] text-white",
+    name: "Midea Horizontal 198L",
+    capacity: "~ 240 LATAS",
+    description: "Bivolt e 3 em 1: festas menores, apartamento, Airbnb",
+    waMessage: "Olá! Quero saber a disponibilidade do Freezer Midea Horizontal 198L",
+    image: "https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796510498/freezer-horizontal-branco-midea-com-painel-de-controle.png"
   }
 ];
 
@@ -99,6 +111,31 @@ const FAQS = [
 
 export default function FreezerLandingPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+
+  // Carrossel de modelos (a partir de 640px; no celular os cards ficam empilhados).
+  const carouselRef = useRef<HTMLDivElement>(null);
+  const [canPrev, setCanPrev] = useState(false);
+  const [canNext, setCanNext] = useState(true);
+
+  const updateArrows = useCallback(() => {
+    const el = carouselRef.current;
+    if (!el) return;
+    setCanPrev(el.scrollLeft > 4);
+    setCanNext(el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
+  }, []);
+
+  useEffect(() => {
+    updateArrows();
+    window.addEventListener('resize', updateArrows);
+    return () => window.removeEventListener('resize', updateArrows);
+  }, [updateArrows]);
+
+  const scrollCarousel = (direction: 1 | -1) => {
+    const el = carouselRef.current;
+    const card = el?.firstElementChild as HTMLElement | null;
+    if (!el || !card) return;
+    el.scrollBy({ left: direction * (card.offsetWidth + 24), behavior: 'smooth' });
+  };
 
   const mainWaLink = generateWaLink("Olá! Vim do site e quero fazer um orçamento para alugar um freezer.");
 
@@ -332,14 +369,40 @@ export default function FreezerLandingPage() {
                 Escolha o freezer certo, a gente entrega.
               </h2>
             </div>
-            <p className="text-sm text-gray-500 max-w-xs">
-              Estoque rotativo. Consulte disponibilidade antes de fechar sua data.
-            </p>
+            <div className="flex items-end gap-6">
+              <p className="text-sm text-gray-500 max-w-xs">
+                Estoque rotativo. Consulte disponibilidade antes de fechar sua data.
+              </p>
+              <div className="hidden sm:flex gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => scrollCarousel(-1)}
+                  disabled={!canPrev}
+                  aria-label="Ver modelos anteriores"
+                  className="w-11 h-11 rounded-full border border-gray-200 bg-white flex items-center justify-center text-gray-900 hover:border-[#E10600] hover:text-[#E10600] transition-colors disabled:opacity-30 disabled:pointer-events-none"
+                >
+                  <ChevronLeft className="w-5 h-5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scrollCarousel(1)}
+                  disabled={!canNext}
+                  aria-label="Ver mais modelos"
+                  className="w-11 h-11 rounded-full border border-gray-200 bg-white flex items-center justify-center text-gray-900 hover:border-[#E10600] hover:text-[#E10600] transition-colors disabled:opacity-30 disabled:pointer-events-none"
+                >
+                  <ChevronRight className="w-5 h-5" />
+                </button>
+              </div>
+            </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            ref={carouselRef}
+            onScroll={updateArrows}
+            className="grid grid-cols-1 gap-6 sm:flex sm:overflow-x-auto sm:snap-x sm:snap-mandatory sm:py-4 sm:-my-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          >
             {PRODUCTS.map(product => (
-              <div key={product.id} className="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group">
+              <div key={product.id} className="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group sm:snap-start sm:shrink-0 sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
                 <div className="h-48 bg-gray-100 relative p-4 flex items-center justify-center">
                   {product.tag && (
                     <span className={`absolute top-4 left-4 text-[10px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full z-10 ${product.tagColor}`}>

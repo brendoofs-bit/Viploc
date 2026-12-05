@@ -166,6 +166,33 @@ export const products = [
     specs: { 'Cor': 'Branco', 'Voltagem': '220V', 'Marca': 'Metalfrio' }
   },
   {
+    id: 'freezer-midea-198l',
+    name: 'Freezer Midea 198L Inverter',
+    categoryId: 'freezers',
+    slug: 'freezer-horizontal-midea-198l-mdrc280sfz',
+    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796510498/freezer-horizontal-branco-midea-com-painel-de-controle.png',
+    gallery: [
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796510498/freezer-horizontal-branco-midea-com-painel-de-controle.png',
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796510500/freezer-horizontal-midea-branco-tampa-superior.png',
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796510501/freezer-horizontal-midea-tampa-aberta-painel-de-controle.png'
+    ],
+    shortDescription: 'Freezer Horizontal Midea 198 litros Inverter, bivolt e 3 em 1: refrigera, conserva e congela.',
+    benefits: ['Bivolt (127V ou 220V)', '3 em 1: refrigera, conserva e congela', 'Inverter, classificação energética A'],
+    recommendedUses: ['Festas em casa', 'Pequenos comércios', 'Residencial'],
+    specs: {
+      'Marca': 'Midea',
+      'Modelo': 'MDRC280SFZ013',
+      'Cor': 'Branco',
+      'Voltagem': 'Bivolt',
+      'Funções': 'Refrigerar, conservar e congelar',
+      'Temperatura': 'de -28 °C a 10 °C',
+      'Dimensões (A x L x P)': '85 x 81,6 x 55 cm',
+      'Peso': '26,10 KG',
+      'Consumo': '17,5 kWh/mês (classificação A)',
+      'Acessórios': '1 cesto, 2 rodízios e dreno frontal'
+    }
+  },
+  {
     id: 'frigobar-consul-117l',
     name: 'Frigobar Consul 117L',
     categoryId: 'frigobar',
