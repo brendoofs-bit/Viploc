@@ -43,3 +43,4 @@ Seguindo esses padrões, garantimos que toda e qualquer nova página ou alteraç
 - Dados estruturados: use `<JsonLd>` com os builders de `src/utils/schema.ts` (Service, FAQPage, BreadcrumbList). Não use `Product`/`Offer` sem preço.
 - Slug inexistente deve renderizar `<NotFound />` (nunca `<Navigate>` para a home).
 - Código que usa `window`/`document` só pode rodar dentro de `useEffect` ou ser carregado via `lazy` após a montagem (ver `CoverageMap`).
+- **Nunca remover `<!--app-head-->` e `<!--app-html-->` do `index.html`** nem pôr `<title>`, description ou Open Graph fixos nele: o pré-render injeta tudo por página. Sem os marcadores o build falha.

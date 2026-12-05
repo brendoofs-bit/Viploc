@@ -11,6 +11,11 @@ const serverDir = path.join(rootDir, 'dist-server');
 const template = fs.readFileSync(path.join(distDir, 'index.html'), 'utf-8');
 const { render, getSiteRoutes, SITE_URL } = await import(pathToFileURL(path.join(serverDir, 'entry-server.js')).href);
 
+// Sem os marcadores o replace não faz nada e o site sai com todas as páginas vazias e com o mesmo título.
+for (const marker of ['<!--app-head-->', '<!--app-html-->']) {
+  if (!template.includes(marker)) throw new Error(`index.html sem o marcador ${marker}: o pré-render não funciona sem ele.`);
+}
+
 // O React 19 emite as tags "hoistable" (<title>, <meta>, <link>) no início do HTML renderizado.
 // Elas são movidas para o <head>; o restante é o markup do app, hidratado no navegador.
 const LEADING_HEAD_TAGS = /^(?:<title>[\s\S]*?<\/title>|<meta\b[^>]*>|<link\b[^>]*>)+/;
