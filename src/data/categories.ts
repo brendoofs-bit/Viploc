@@ -64,7 +64,7 @@ export const categories = [
     keyword: 'refresqueira',
     description: 'Sucos e refrescos gelados servidos na torneira em festas e eventos.',
     icon: 'CupSoda',
-    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/categoria-refresqueira-viploc.png',
+    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518695/categoria-refresqueira-viploc.png',
     related: ['cervejeiras', 'expositores-de-bebidas', 'freezers'],
   },
   {
@@ -97,7 +97,7 @@ export const categories = [
     keyword: 'fogão industrial',
     description: 'Fogões industriais a gás para buffets, eventos e cozinhas de alta demanda.',
     icon: 'Flame',
-    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/categoria-fogao-industrial-viploc.png',
+    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518694/categoria-fogao-industrial-viploc.png',
     related: ['freezers', 'geladeiras', 'refresqueira'],
   },
   {

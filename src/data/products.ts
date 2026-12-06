@@ -199,12 +199,12 @@ export const products = [
     categoryId: 'refresqueira',
     slug: 'refresqueira-ibbl-30l-2-cubas-bbs2',
     showCoverInGallery: true,
-    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-30-litros-2-cubas-inox.webp',
+    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518698/refresqueira-ibbl-bbs2-30-litros-2-cubas-inox.webp',
     gallery: [
-      'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-30-litros-2-cubas-inox.webp',
-      'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-2-cubas-vista-frontal.webp',
-      'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-com-sucos-servidos.webp',
-      'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-bandeja-pingadeira-removivel.webp'
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518698/refresqueira-ibbl-bbs2-30-litros-2-cubas-inox.webp',
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518699/refresqueira-ibbl-bbs2-2-cubas-vista-frontal.webp',
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518701/refresqueira-ibbl-bbs2-com-sucos-servidos.webp',
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518702/refresqueira-ibbl-bbs2-bandeja-pingadeira-removivel.webp'
     ],
     shortDescription: 'Refresqueira dupla IBBL BBS2, com 2 depósitos de 15 litros (30 litros no total), gabinete em inox e refrigeração por ecocompressor.',
     benefits: ['2 depósitos de 15 litros: dois sabores ao mesmo tempo', 'Ecocompressor de baixo consumo', 'Torneiras Easy Clean desmontáveis'],
@@ -229,9 +229,9 @@ export const products = [
     categoryId: 'fogao-industrial',
     slug: 'fogao-industrial-metalmaq-4-bocas-m14',
     showCoverInGallery: true,
-    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/fogao-industrial-metalmaq-m14-stori-premium-4-bocas-40x40.webp',
+    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518697/fogao-industrial-metalmaq-m14-stori-premium-4-bocas-40x40.webp',
     gallery: [
-      'https://res.cloudinary.com/dt8fp7f6t/image/upload/fogao-industrial-metalmaq-m14-stori-premium-4-bocas-40x40.webp'
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/v1796518697/fogao-industrial-metalmaq-m14-stori-premium-4-bocas-40x40.webp'
     ],
     shortDescription: 'Fogão industrial Metalmaq M14 Stori Premium, com 4 bocas, grelhas de 40x40 em ferro fundido e pés. Sem forno.',
     benefits: ['4 bocas com grelhas de 40x40', 'Grelhas reforçadas em ferro fundido', 'Bandeja aparadora'],
