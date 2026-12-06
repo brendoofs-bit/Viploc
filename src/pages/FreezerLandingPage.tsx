@@ -243,16 +243,16 @@ export default function FreezerLandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center divide-y sm:divide-y-0 sm:divide-x divide-gray-100">
             <div className="pt-4 sm:pt-0">
-              <p className="text-3xl sm:text-4xl font-black text-[#E10600] mb-1">+2.500</p>
-              <p className="text-[10px] sm:text-xs font-bold text-gray-400 uppercase tracking-widest">EVENTOS ATENDIDOS</p>
+              <p className="text-3xl sm:text-4xl font-black text-[#E10600] mb-1">4,9<Star className="inline w-5 h-5 sm:w-6 sm:h-6 ml-1 -mt-1 fill-current" /></p>
+              <p className="text-[10px] sm:text-xs font-bold text-gray-400 uppercase tracking-widest">99 AVALIAÇÕES NO GOOGLE</p>
             </div>
             <div className="pt-8 sm:pt-0">
               <p className="text-3xl sm:text-4xl font-black text-[#E10600] mb-1">Mesmo dia</p>
               <p className="text-[10px] sm:text-xs font-bold text-gray-400 uppercase tracking-widest">ENTREGA, SE HOUVER DISPONIBILIDADE</p>
             </div>
             <div className="pt-8 sm:pt-0">
-              <p className="text-3xl sm:text-4xl font-black text-[#E10600] mb-1">4,9<Star className="inline w-5 h-5 sm:w-6 sm:h-6 ml-1 -mt-1 fill-current" /></p>
-              <p className="text-[10px] sm:text-xs font-bold text-gray-400 uppercase tracking-widest">AVALIAÇÃO MÉDIA</p>
+              <p className="text-3xl sm:text-4xl font-black text-[#E10600] mb-1">Entrega</p>
+              <p className="text-[10px] sm:text-xs font-bold text-gray-400 uppercase tracking-widest">E RETIRADA INCLUÍDAS NO ORÇAMENTO</p>
             </div>
           </div>
         </div>
@@ -508,7 +508,7 @@ export default function FreezerLandingPage() {
             {[
               { name: "Renata M.", ctx: "Tijuca - Festa em casa", text: "Aluguei pra festa de 15 anos da minha filha às 22h de uma sexta. No sábado às 9h o freezer estava em casa. Salvou o evento." },
               { name: "Diego S.", ctx: "Bar em Vila Isabel", text: "Uso a VIPLOC no meu bar há 2 anos. Nunca tive um freezer que não gelou. Preço honesto, gente séria." },
-              { name: "Camila & Bruno", ctx: "Casamento - Região dos Lagos", text: "Casamento pra 300 pessoas em Búzios. Chegou no horário, deu conta de toda a bebida. Recomendo de olhos fechados." }
+              { name: "Claudia D.", ctx: "Avaliação no Google", text: "Equipamentos super conservados, atendimento excelente desde primeiro contato até a devolução! Profissionalismo e pontualidade, indico sem dúvida!!!!" }
             ].map((test, idx) => (
               <div key={idx} className="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm flex flex-col justify-between">
                 <div>

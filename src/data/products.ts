@@ -82,7 +82,7 @@ export const products = [
     shortDescription: 'Cervejeira Gelopar Preta 570 litros, para bares, restaurantes, festas e eventos.',
     benefits: ['Controlador eletrônico', 'Refrigeração de alta eficiência', 'Design elegante preta'],
     recommendedUses: ['Bares', 'Festas', 'Eventos esportivos'],
-    specs: { 'Cor': 'Preto', 'Voltagem': '220V', 'Peso': '49,90 KG' }
+    specs: { 'Cor': 'Preto', 'Voltagem': '220V', 'Peso': '89,00 KG' }
   },
   {
     id: 'cervejeira-gelopar-full-black-570l',
