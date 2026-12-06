@@ -194,6 +194,62 @@ export const products = [
     }
   },
   {
+    id: 'refresqueira-ibbl-bbs2',
+    name: 'Refresqueira IBBL BBS2 30L 2 Cubas',
+    categoryId: 'refresqueira',
+    slug: 'refresqueira-ibbl-30l-2-cubas-bbs2',
+    showCoverInGallery: true,
+    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-30-litros-2-cubas-inox.webp',
+    gallery: [
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-30-litros-2-cubas-inox.webp',
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-2-cubas-vista-frontal.webp',
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-com-sucos-servidos.webp',
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/refresqueira-ibbl-bbs2-bandeja-pingadeira-removivel.webp'
+    ],
+    shortDescription: 'Refresqueira dupla IBBL BBS2, com 2 depósitos de 15 litros (30 litros no total), gabinete em inox e refrigeração por ecocompressor.',
+    benefits: ['2 depósitos de 15 litros: dois sabores ao mesmo tempo', 'Ecocompressor de baixo consumo', 'Torneiras Easy Clean desmontáveis'],
+    recommendedUses: ['Festas e eventos', 'Buffets', 'Restaurantes e padarias'],
+    specs: {
+      'Marca': 'IBBL',
+      'Modelo': 'Refresqueira Dupla BBS-2 (ref. 17111001)',
+      'Capacidade': '2 depósitos de 15 litros (30 litros)',
+      'Gabinete': 'Inox',
+      'Evaporador': 'Aço inox 304',
+      'Depósitos': 'Policarbonato cristal injetado',
+      'Refrigeração': 'Ecocompressor, com controle automático de temperatura',
+      'Agitação': 'Pás de alta resistência',
+      'Torneiras': 'Easy Clean, desmontáveis',
+      'Pingadeira': 'Tipo bandeja, removível',
+      'Uso': 'Ambientes internos e externos cobertos'
+    }
+  },
+  {
+    id: 'fogao-industrial-metalmaq-m14',
+    name: 'Fogão Industrial Metalmaq M14 4 Bocas',
+    categoryId: 'fogao-industrial',
+    slug: 'fogao-industrial-metalmaq-4-bocas-m14',
+    showCoverInGallery: true,
+    image: 'https://res.cloudinary.com/dt8fp7f6t/image/upload/fogao-industrial-metalmaq-m14-stori-premium-4-bocas-40x40.webp',
+    gallery: [
+      'https://res.cloudinary.com/dt8fp7f6t/image/upload/fogao-industrial-metalmaq-m14-stori-premium-4-bocas-40x40.webp'
+    ],
+    shortDescription: 'Fogão industrial Metalmaq M14 Stori Premium, com 4 bocas, grelhas de 40x40 em ferro fundido e pés. Sem forno.',
+    benefits: ['4 bocas com grelhas de 40x40', 'Grelhas reforçadas em ferro fundido', 'Bandeja aparadora'],
+    recommendedUses: ['Buffets e eventos', 'Cozinhas industriais', 'Festas com panelões'],
+    specs: {
+      'Marca': 'Metalmaq',
+      'Modelo': 'M14 Stori Premium',
+      'Bocas': '4',
+      'Grelhas': '40x40, reforçadas em ferro fundido',
+      'Queimadores': 'Ferro fundido',
+      'Forno': 'Sem forno',
+      'Base': 'Com pés',
+      'Acessórios': 'Bandeja aparadora',
+      'Altura': '81,5 cm',
+      'Gás': 'Botijão não incluso na locação'
+    }
+  },
+  {
     id: 'frigobar-consul-117l',
     name: 'Frigobar Consul 117L',
     categoryId: 'frigobar',
